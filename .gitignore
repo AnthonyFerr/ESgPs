@@ -70,3 +70,4 @@ Testing/
 # misc dirs
 .vscode/
 lib/
+.pio/
